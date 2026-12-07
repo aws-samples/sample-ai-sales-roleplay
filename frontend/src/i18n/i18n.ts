@@ -43,7 +43,7 @@ i18n
     },
 
     // 初期化時に翻訳がロードされるまで待機
-    initImmediate: false,
+    initAsync: false,
   });
 
 export default i18n;
