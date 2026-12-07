@@ -39,4 +39,4 @@ jobs:
           ESLINT_FAIL_ON_WARNING=true npm run lint
 
       - name: Check TypeScript compilation
-        run: tsc --noEmit
+        run: npx tsc --noEmit
