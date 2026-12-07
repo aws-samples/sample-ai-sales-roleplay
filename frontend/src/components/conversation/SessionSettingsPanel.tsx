@@ -54,7 +54,7 @@ const SessionSettingsPanel: React.FC<SessionSettingsPanelProps> = ({
   setVideoRecordingEnabled,
   recordingSettingLocked = false,
 }) => {
-  // i18nリソースは静的にバンドルされ initImmediate:false で同期初期化されるため、
+  // i18nリソースは静的にバンドルされ initAsync:false で同期初期化されるため、
   // 初回レンダリング時点で t() は正しい翻訳を返す。フォールバック機構は不要であり、
   // 翻訳テキストは ja.json / en.json を単一の真実の源とする（二重管理を排除）。
   const { t } = useTranslation();
